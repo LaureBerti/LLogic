@@ -28,6 +28,13 @@
     "bytes": 16074151
   },
   {
+    "ontology": "mesh",
+    "file": "mesh.ttl",
+    "source": "http://purl.bioontology.org/ontology/MESH/ (NCBO BioPortal, dcterms:source UMLS 2025AB, owl:versionInfo 2026_2025_08_15)",
+    "sha256": "542e03d3cb61fe543d2ad7b53312ff4a94871c82690afc12b289e430b01dcef6",
+    "bytes": 841707586
+  },
+  {
     "ontology": "gemet",
     "file": "gemet.rdf",
     "source": "https://www.eionet.europa.eu/gemet/",

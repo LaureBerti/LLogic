@@ -320,7 +320,7 @@ def task_c6_mixed(cfg: DictConfig, out_dir: str) -> dict[str, Any]:
         "n_general_cells": n1, "n_technical_cells": n2,
         "effect_size_r": round(float(z / np.sqrt(n1 + n2)), 4),
         "note": ("treats each model/strategy cell as a replicate of its domain; "
-                 "this is the pseudoreplication the reviewer identifies"),
+                 "this is the pseudoreplication the ontology-level test below avoids"),
     }
 
     per_onto = frame.groupby(["ontology", "domain"]).concept_coverage.mean().reset_index()

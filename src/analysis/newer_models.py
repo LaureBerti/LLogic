@@ -8,7 +8,7 @@ from collections import defaultdict
 from pathlib import Path
 
 SRC = Path(__file__).resolve().parent.parent.parent
-OUT = SRC / "outputs/paper_ready/analysis/r1_newer_models.json"
+OUT = SRC / "outputs/paper_ready/analysis/newer_models.json"
 
 CORE = ("gemma2_2b", "llama3.2_latest", "mistral_7b", "qwen2.5_7b")
 NEW = ("gemma4_latest", "qwen3_8b", "qwen3_30b-a3b")
@@ -138,7 +138,7 @@ def main() -> None:
                 "mcnemar_p": mcnemar_exact(b, c),
             }
 
-    art = {"note": ("Generalisation experiment for Reviewer 1. The newer models form a separate "
+    art = {"note": ("Generalisation experiment. The newer models form a separate "
                     "grid and are never pooled with the four core models; the MoE/dense contrast "
                     "is matched on shared ontologies only."),
            "compile_gate": "fol_parse_success == 1",

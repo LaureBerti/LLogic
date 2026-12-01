@@ -249,7 +249,7 @@ for m in MODELS:
 print("")
 print("All done. Sync results back:")
 print("  rsync -av vm:/path/to/JAMER/outputs/results/mesh/ \\")
-print("            /Users/laureberti/Projects/JAMER/outputs/results/mesh/")
+print("            /path/to/JAMER/outputs/results/mesh/")
 EOF
 
 echo ""
