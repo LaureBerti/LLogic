@@ -9,15 +9,16 @@ LLOGIC is a three-phase empirical framework that compiles LLM-generated first-or
 (FOL) statements into a Z3 SMT solver to measure whether large language models stay
 logically consistent when defining and relating concepts in formal OWL/SKOS ontologies.
 
-**Headline finding:** *LLM inconsistency is relational, not definitional.* Across the 2,248
-responses that reach a checkable formula the solver finds two contradictions (0.089%, 95% CI
-[0.011, 0.32]%), yet symmetry-violation rates reach **100%** and `subClassOf`
-transitivity-violation rates span **14–74%** across ontologies, reaching **92%** in the worst
-cell.
+**Headline finding:** *relational inconsistency is measurable and severe, while a concept-level
+satisfiability check is near-vacuous here.* Z3 returns `unsat` for one response of the 2,302 that
+reach a checkable formula; that is reported as an observation and **not as a rate**, because the
+check is blind to self-negating definitions (0 of 168 injected) and 38.5% of the grid never
+reaches it. Symmetry-violation rates reach **100%** and `subClassOf` transitivity-violation rates
+span **14–74%** across ontologies, reaching **92%** in the worst cell.
 
 **Two qualifications the numbers require, both measured rather than assumed:**
 
-* The bound covers only the responses the solver can reach. **40.0% of the 3,744 it cannot**,
+* Any count covers only the responses the solver can reach. **38.5% of the 3,744 it cannot**,
   and their content is characterised rather than treated as benign.
 * Passing the satisfiability check does not mean a definition is usable. Asserting
   filter-accepted definitions into ontologies that declare disjointness produces **0
